@@ -1,0 +1,12 @@
+{
+  "name": "shop-management-system",
+  "version": "1.0.0",
+  "description": "Shop Management System Desktop Application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^40.0.0"
+  }
+}
